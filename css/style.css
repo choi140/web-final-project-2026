@@ -165,7 +165,6 @@ h3 {
   width: 100%;
 }
 
-/* 헤더 */
 .header {
   position: sticky;
   top: 0;
@@ -300,7 +299,6 @@ h3 {
   background-color: var(--text);
 }
 
-/* hero */
 .hero {
   position: relative;
   height: 100vh;
@@ -386,7 +384,6 @@ h3 {
   opacity: 0.85;
 }
 
-/* 천울 이야기 */
 .story {
   padding: 96px 0;
   overflow: hidden;
@@ -1201,7 +1198,18 @@ body.dark .flatpickr-day:hover {
 
   .tea-swiper .swiper-button-prev,
   .tea-swiper .swiper-button-next {
-    display: none;
+    width: 36px;
+    height: 36px;
+    top: 106px;
+    margin-top: -18px;
+    --swiper-navigation-size: 14px;
+  }
+
+  .tea-swiper .swiper-button-prev {
+    left: calc(50% - 39vw - 18px);
+  }
+  .tea-swiper .swiper-button-next {
+    right: calc(50% - 39vw - 18px);
   }
 
   .brew-tip {
