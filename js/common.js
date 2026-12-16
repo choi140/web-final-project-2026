@@ -3,7 +3,11 @@ const body = document.querySelector('body');
 
 themeBtn.addEventListener('click', function () {
   body.classList.toggle('dark');
-  themeBtn.textContent = body.classList.contains('dark') ? '라이트' : '다크';
+  if (body.classList.contains('dark')) {
+    themeBtn.textContent = '라이트';
+  } else {
+    themeBtn.textContent = '다크';
+  }
 });
 
 const menuBtn = document.querySelector('#menu-btn');
