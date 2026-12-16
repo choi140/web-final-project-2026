@@ -1,321 +1,279 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="직접 블렌딩한 잎차와 티 클래스를 만나는 로컬 티 브랜드, 천울입니다."
-    />
-    <title>천천히 우려내다, 천울</title>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="천울은 직접 블렌딩한 잎차를 판매하고 티 클래스를 여는 로컬 티 브랜드입니다. 천천히 우려낸 하루를 만나 보세요.">
+  <title>천울 (Cheonul) - 천천히 우려낸 하루</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 공통 헤더 -->
+  <header class="header header-over">
+    <div class="header-inner">
+      <a href="index.html" class="logo">천울</a>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Nanum+Myeongjo&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
+      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+        <ul class="gnb-list">
+          <li><a href="index.html#story">브랜드 이야기</a></li>
+          <li><a href="index.html#collection">천울 컬렉션</a></li>
+          <li><a href="index.html#brewing">우리는 법</a></li>
+          <li><a href="index.html#class">티 클래스</a></li>
+          <li><a href="contact.html">문의하기</a></li>
+        </ul>
+      </nav>
 
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-    />
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header class="header">
-      <div class="header-inner">
-        <h1 class="logo"><a href="index.html">Neurin Leaf</a></h1>
-
-        <nav class="gnb" id="gnb" aria-label="주요 메뉴">
-          <ul class="gnb-list">
-            <li><a href="#story">Story</a></li>
-            <li><a href="#collection">Collection</a></li>
-            <li><a href="#brew">Brew</a></li>
-            <li><a href="#tea-class">Class</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </nav>
-
-        <div class="header-buttons">
-          <button
-            type="button"
-            class="theme-toggle"
-            id="themeToggle"
-            aria-label="다크모드 전환"
-          >
-            <span class="theme-toggle-knob"></span>
-          </button>
-          <button
-            type="button"
-            class="menu-toggle"
-            id="menuToggle"
-            aria-label="메뉴 열기"
-          >
-            <span class="menu-toggle-line"></span>
-            <span class="menu-toggle-line"></span>
-            <span class="menu-toggle-line"></span>
-          </button>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <section class="hero" id="hero">
-        <div class="inner hero-content">
-          <p class="hero-label">Blending Tea Brand</p>
-          <h2 class="hero-title">A Slow Cup<br />for a Slow Day</h2>
-          <p class="hero-text">
-            천천히 우려낸 하루. 직접 블렌딩한 잎차, 천울입니다.
-          </p>
-          <a href="#collection" class="btn btn-light">Explore</a>
-        </div>
-        <p class="hero-scroll">Scroll</p>
-      </section>
-
-      <section class="story" id="story">
-        <div class="inner story-inner">
-          <div class="story-image">
-            <img
-              src="images/story.jpg"
-              alt="나무 테이블 위에 놓인 찻주전자와 찻잔"
-            />
-          </div>
-          <div class="story-text">
-            <p class="section-label">Brand Story</p>
-            <h2 class="section-title">Slowly,<br />Leaf by Leaf</h2>
-            <p>
-              천울은 작은 티룸에서 시작한 블렌딩 티 브랜드입니다. 찻잎을 고르고,
-              섞고, 맛보는 일을 서두르지 않습니다.
-            </p>
-            <p class="story-body">
-              직접 고른 찻잎에 꽃과 허브를 더해 다섯 가지 차를 만듭니다. 차를
-              처음 마시는 분도 편하게 즐길 수 있도록 향은 또렷하게, 맛은
-              부드럽게 맞췄습니다.
-            </p>
-            <p class="story-body">
-              바쁜 하루 중에 차 한 잔을 우리는 3분, 그 짧은 쉼을 전하고
-              싶습니다.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="collection" id="collection">
-        <div class="inner">
-          <p class="section-label">Tea Collection</p>
-          <h2 class="section-title">Five Blends</h2>
-          <p class="section-desc">
-            천울이 직접 블렌딩한 다섯 가지 차를 소개합니다.
-          </p>
-
-          <div class="swiper tea-swiper">
-            <div class="swiper-wrapper">
-              <div class="swiper-slide">
-                <article class="tea-card">
-                  <img
-                    src="images/tea-1.jpg"
-                    alt="찻잔에 담긴 진한 붉은빛의 홍차"
-                  />
-                  <p class="tea-number">No. 01</p>
-                  <h3 class="tea-name">아침볕</h3>
-                  <p class="tea-type">홍차 블렌드</p>
-                  <p class="tea-desc">
-                    하루를 시작할 때 마시는 진한 차입니다. 우유를 넣어 밀크티로
-                    마셔도 좋습니다.
-                  </p>
-                </article>
-              </div>
-
-              <div class="swiper-slide">
-                <article class="tea-card">
-                  <img
-                    src="images/tea-2.jpg"
-                    alt="유리 다관에 우려낸 연둣빛 녹차"
-                  />
-                  <p class="tea-number">No. 02</p>
-                  <h3 class="tea-name">숲그늘</h3>
-                  <p class="tea-type">녹차</p>
-                  <p class="tea-desc">
-                    깔끔하고 풀 향이 나는 차입니다. 식사 뒤에 입안을 개운하게 해
-                    줍니다.
-                  </p>
-                </article>
-              </div>
-
-              <div class="swiper-slide">
-                <article class="tea-card">
-                  <img
-                    src="images/tea-3.jpg"
-                    alt="말린 캐모마일 꽃과 노란빛 꽃차"
-                  />
-                  <p class="tea-number">No. 03</p>
-                  <h3 class="tea-name">꽃잠</h3>
-                  <p class="tea-type">캐모마일 꽃차 · 무카페인</p>
-                  <p class="tea-desc">
-                    잠들기 전에 마시는 차입니다. 사과를 닮은 달콤한 향이 납니다.
-                  </p>
-                </article>
-              </div>
-
-              <div class="swiper-slide">
-                <article class="tea-card">
-                  <img
-                    src="images/tea-4.jpg"
-                    alt="유리잔에 담긴 붉은 히비스커스 차"
-                  />
-                  <p class="tea-number">No. 04</p>
-                  <h3 class="tea-name">노을</h3>
-                  <p class="tea-type">히비스커스 블렌드 · 무카페인</p>
-                  <p class="tea-desc">
-                    새콤하고 붉은빛이 도는 차입니다. 얼음을 넣어 차갑게 마시기
-                    좋습니다.
-                  </p>
-                </article>
-              </div>
-
-              <div class="swiper-slide">
-                <article class="tea-card">
-                  <img
-                    src="images/tea-5.jpg"
-                    alt="도자기 잔에 담긴 갈색빛 루이보스 차"
-                  />
-                  <p class="tea-number">No. 05</p>
-                  <h3 class="tea-name">밤산책</h3>
-                  <p class="tea-type">루이보스 · 무카페인</p>
-                  <p class="tea-desc">
-                    고소하고 부드러운 차입니다. 늦은 저녁에도 부담 없이 마실 수
-                    있습니다.
-                  </p>
-                </article>
-              </div>
-            </div>
-
-            <div class="swiper-pagination"></div>
-            <div class="swiper-button-prev"></div>
-            <div class="swiper-button-next"></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="brew" id="brew">
-        <div class="inner">
-          <p class="section-label">How to Brew</p>
-          <h2 class="section-title">Four Steps<br />to a Good Cup</h2>
-          <p class="section-desc">
-            네 단계만 따라 하면 집에서도 맛있게 우릴 수 있습니다.
-          </p>
-
-          <ol class="brew-list">
-            <li class="brew-step">
-              <span class="brew-number">01</span>
-              <h3 class="brew-title">물 온도</h3>
-              <p class="brew-desc">
-                끓인 물을 잠시 식혀 주세요. 녹차는 70~80℃, 홍차와 허브차는
-                90~95℃가 알맞습니다.
-              </p>
-            </li>
-            <li class="brew-step">
-              <span class="brew-number">02</span>
-              <h3 class="brew-title">찻잎 양</h3>
-              <p class="brew-desc">
-                물 200ml에 찻잎 2g을 넣습니다. 티스푼으로 한 숟갈이면
-                충분합니다.
-              </p>
-            </li>
-            <li class="brew-step">
-              <span class="brew-number">03</span>
-              <h3 class="brew-title">우리는 시간</h3>
-              <p class="brew-desc">
-                녹차는 2분, 홍차와 허브차는 3분 동안 우립니다. 오래 우리면
-                떫은맛이 강해집니다.
-              </p>
-            </li>
-            <li class="brew-step">
-              <span class="brew-number">04</span>
-              <h3 class="brew-title">따르기</h3>
-              <p class="brew-desc">
-                찻잎을 걸러 마지막 한 방울까지 따라 주세요. 물이 남아 있으면
-                다음 잔이 떫어집니다.
-              </p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="tea-class" id="tea-class">
-        <div class="inner tea-class-inner">
-          <div class="tea-class-text">
-            <p class="section-label">Tea Class</p>
-            <h2 class="section-title">Blend Your<br />Own Tea</h2>
-            <p>
-              매주 토요일, 티룸에서 나만의 블렌딩 티를 만드는 클래스를 엽니다.
-              차를 처음 접하는 분도 참여할 수 있습니다.
-            </p>
-          </div>
-          <div class="tea-class-buttons">
-            <button type="button" class="btn btn-light" id="classModalOpen">
-              Class Schedule
-            </button>
-            <a href="contact.html" class="btn btn-white">Contact</a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="inner">
-        <div class="footer-inner">
-          <div class="footer-info">
-            <p class="footer-logo">Neurin Leaf</p>
-            <address class="footer-address">
-              천울 티룸 · 제주특별자치도 서귀포시 강정동 천울로 12, 1층<br />
-              화요일~일요일 11:00~20:00 (월요일 휴무)
-            </address>
-          </div>
-          <ul class="footer-sns">
-            <li><a href="#">Instagram</a></li>
-            <li><a href="#">Blog</a></li>
-          </ul>
-        </div>
-        <p class="footer-copy">© 2026 Chunoul. 가상 브랜드 사이트입니다.</p>
-      </div>
-    </footer>
-
-    <div
-      class="modal"
-      id="classModal"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="classModalTitle"
-    >
-      <div class="modal-box">
-        <p class="section-label">Tea Class</p>
-        <h2 class="modal-title" id="classModalTitle">티 클래스 일정</h2>
-        <dl class="modal-list">
-          <dt>일정</dt>
-          <dd>매주 토요일 오후 2시</dd>
-          <dt>소요 시간</dt>
-          <dd>약 90분</dd>
-          <dt>정원</dt>
-          <dd>6명</dd>
-          <dt>참가비</dt>
-          <dd>35,000원 (재료 포함)</dd>
-          <dt>준비물</dt>
-          <dd>없음 (도구와 재료는 티룸에 준비되어 있습니다)</dd>
-        </dl>
-        <button
-          type="button"
-          class="btn btn-primary modal-close"
-          id="classModalClose"
-        >
-          닫기
+      <div class="header-btns">
+        <button type="button" class="theme-btn" id="theme-btn" aria-label="다크 모드 전환">다크</button>
+        <button type="button" class="menu-btn" id="menu-btn" aria-label="메뉴 열기">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
         </button>
       </div>
     </div>
+  </header>
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="js/common.js"></script>
-    <script src="js/main.js"></script>
-  </body>
+  <main>
+    <!-- 1. 히어로 -->
+    <section class="hero" id="hero">
+      <div class="hero-text">
+        <p class="hero-label">CHEONUL</p>
+        <h1>천천히 우려낸 하루</h1>
+        <p class="hero-desc">바쁜 일상 속 작은 쉼표, 천울이 정성껏 블렌딩한 한 잔의 여운.</p>
+        <a href="#collection" class="btn">천울 컬렉션 보기</a>
+      </div>
+    </section>
+
+    <!-- 2. 브랜드 이야기 -->
+    <section class="story" id="story">
+      <div class="story-inner">
+        <div class="story-img" data-aos="fade-right">
+          <img src="images/story.jpg" alt="천울 티룸의 말린 찻잎과 다기">
+        </div>
+        <div class="story-text" data-aos="fade-left">
+          <p class="section-label">CHEONUL'S STORY</p>
+          <h2>천울의 시작</h2>
+          <p>천울은 서귀포의 작은 골목에서 시작한 블렌드 티 브랜드입니다. 빠르게 소비되는 카페인 대신 잎이 물에 풀리며 향이 번지는 느린 시간을 전하고 싶었습니다.</p>
+          <p>계절을 나타내는 찻잎과 국내산 허브, 말린 과일을 소량씩 배합해 일상에 부담 없이 스며드는 차를 만듭니다.</p>
+          <p>오늘 하루가 조금 길었다면, 따뜻한 물 한 잔을 부어 천천히 가라앉는 시간을 가져 보세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 천울 컬렉션 (Swiper) -->
+    <section class="collection" id="collection">
+      <div class="section-inner">
+        <div class="section-head" data-aos="fade-up">
+          <p class="section-label">SIGNATURE BLENDS</p>
+          <h2>천울 컬렉션</h2>
+          <p class="section-desc">다섯 가지 수색과 향으로 고르는 오늘의 차</p>
+        </div>
+      </div>
+
+      <!-- 슬라이더는 화면 끝까지 넓게 (옆 카드가 화면 가장자리에서 잘려 보이도록) -->
+      <div class="swiper tea-swiper" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <article class="swiper-slide card">
+            <div class="card-img">
+              <img src="images/tea1.jpg" alt="아침볕 홍차 블렌드">
+            </div>
+            <div class="card-body">
+              <p class="card-type">홍차 블렌드</p>
+              <h3>아침볕</h3>
+              <p>하루를 시작할 때 마시는 진한 차</p>
+              <div class="card-detail">
+                <p class="detail-desc">진하게 우러나는 홍차에 오렌지 껍질을 더했습니다. 하루를 시작할 때 마시기 좋은 묵직하고 따뜻한 맛입니다.</p>
+                <p class="detail-temp">95°C</p>
+                <p class="detail-time">3분</p>
+              </div>
+              <button type="button" class="btn btn-small tea-btn">자세히 보기</button>
+            </div>
+          </article>
+
+          <article class="swiper-slide card">
+            <div class="card-img">
+              <img src="images/tea2.jpg" alt="숲그늘 녹차">
+            </div>
+            <div class="card-body">
+              <p class="card-type">녹차</p>
+              <h3>숲그늘</h3>
+              <p>깔끔하고 풀 향이 나는 차</p>
+              <div class="card-detail">
+                <p class="detail-desc">어린 찻잎을 덖어 풀 향이 깨끗하게 남는 녹차입니다. 입안을 말끔하게 정리해 주는 담백한 맛이 특징입니다.</p>
+                <p class="detail-temp">80°C</p>
+                <p class="detail-time">2분</p>
+              </div>
+              <button type="button" class="btn btn-small tea-btn">자세히 보기</button>
+            </div>
+          </article>
+
+          <article class="swiper-slide card">
+            <div class="card-img">
+              <img src="images/tea3.jpg" alt="꽃잠 캐모마일 꽃차">
+            </div>
+            <div class="card-body">
+              <p class="card-type">캐모마일 꽃차</p>
+              <h3>꽃잠</h3>
+              <p>잠들기 전에 마시는 무카페인 차</p>
+              <div class="card-detail">
+                <p class="detail-desc">캐모마일 꽃을 통째로 말려 은은한 사과 향이 납니다. 카페인이 없어 잠들기 전에 마시기 좋습니다.</p>
+                <p class="detail-temp">90°C</p>
+                <p class="detail-time">4분</p>
+              </div>
+              <button type="button" class="btn btn-small tea-btn">자세히 보기</button>
+            </div>
+          </article>
+
+          <article class="swiper-slide card">
+            <div class="card-img">
+              <img src="images/tea4.jpg" alt="노을 히비스커스 블렌드">
+            </div>
+            <div class="card-body">
+              <p class="card-type">히비스커스 블렌드</p>
+              <h3>노을</h3>
+              <p>새콤하고 붉은 빛이 도는 차</p>
+              <div class="card-detail">
+                <p class="detail-desc">히비스커스와 말린 베리를 섞어 새콤한 맛과 붉은 수색이 고운 차입니다. 차갑게 식혀 마셔도 좋습니다.</p>
+                <p class="detail-temp">95°C</p>
+                <p class="detail-time">5분</p>
+              </div>
+              <button type="button" class="btn btn-small tea-btn">자세히 보기</button>
+            </div>
+          </article>
+
+          <article class="swiper-slide card">
+            <div class="card-img">
+              <img src="images/tea5.jpg" alt="밤산책 루이보스">
+            </div>
+            <div class="card-body">
+              <p class="card-type">루이보스</p>
+              <h3>밤산책</h3>
+              <p>고소하고 부드러운 무카페인 차</p>
+              <div class="card-detail">
+                <p class="detail-desc">루이보스에 볶은 보리를 더해 고소하고 부드럽습니다. 카페인이 없어 늦은 밤에도 부담 없이 즐길 수 있습니다.</p>
+                <p class="detail-temp">95°C</p>
+                <p class="detail-time">5분</p>
+              </div>
+              <button type="button" class="btn btn-small tea-btn">자세히 보기</button>
+            </div>
+          </article>
+        </div>
+
+        <button type="button" class="swiper-button-prev" aria-label="이전 차 보기"></button>
+        <button type="button" class="swiper-button-next" aria-label="다음 차 보기"></button>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- 4. 차 우리는 법 -->
+    <section class="brewing" id="brewing">
+      <div class="section-inner">
+        <div class="section-head center" data-aos="fade-up">
+          <p class="section-label">BREWING GUIDE</p>
+          <h2>차 우리는 법</h2>
+          <p class="section-desc">가장 부드러운 향을 만나는 네 번의 호흡</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-aos="fade-up" data-aos-delay="0">
+            <span class="step-num">01</span>
+            <h3>물 온도</h3>
+            <p>끓인 물을 한 김 식혀 85~90°C의 부드러운 온도를 맞춥니다.</p>
+          </li>
+          <li class="step" data-aos="fade-up" data-aos-delay="100">
+            <span class="step-num">02</span>
+            <h3>찻잎 양</h3>
+            <p>물 200ml 기준 티스푼 1스푼(약 2.5g)을 다기에 담습니다.</p>
+          </li>
+          <li class="step" data-aos="fade-up" data-aos-delay="200">
+            <span class="step-num">03</span>
+            <h3>우리는 시간</h3>
+            <p>뚜껑을 덮고 3분간 기다리며 잎이 천천히 피어나는 것을 봅니다.</p>
+          </li>
+          <li class="step" data-aos="fade-up" data-aos-delay="300">
+            <span class="step-num">04</span>
+            <h3>따르기</h3>
+            <p>마지막 한 방울까지 잔에 나누어 따르고 온기를 음미합니다.</p>
+          </li>
+        </ol>
+
+        <div class="brew-tip" data-aos="fade-up" data-aos-delay="400">
+          <p class="section-label">TIP</p>
+          <p>같은 찻잎으로 두 번째 우릴 때는 30초 더 길게 두면 맛이 고르게 우러납니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 티 클래스 안내 -->
+    <section class="class-section" id="class">
+      <div class="class-inner">
+        <p class="section-label" data-aos="fade-up">SEASONAL TEA CLASS</p>
+        <h2 class="class-title" data-aos="fade-up" data-aos-delay="100">천천히, 한 잔</h2>
+
+        <div class="class-desc" data-aos="fade-up" data-aos-delay="200">
+          <p>매주 토요일 서귀포 티룸에서<br>나만의 블렌드 티를 만들어 보세요.<br>소규모로 약 90분 동안 진행됩니다.</p>
+          <p lang="en">Every Saturday, blend your own tea<br>at our Seogwipo tea room,<br>slowly and at your own pace.</p>
+        </div>
+
+        <a href="contact.html" class="class-link" data-aos="fade-up" data-aos-delay="300">
+          <span class="class-btn" aria-hidden="true">&rarr;</span>
+          <span class="class-link-text">클래스 문의하기</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 공통 푸터 -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">천울</p>
+        <p>천천히 우려낸 하루 · Cheonul</p>
+      </div>
+      <address class="footer-info">
+        <p class="footer-title">티룸 위치 및 운영시간</p>
+        <p>제주특별자치도 서귀포시 천울로 15, 1층</p>
+        <p>화~일 11:00 ~ 20:00 (매주 월요일 휴무)</p>
+      </address>
+      <div class="footer-sns">
+        <p class="footer-title">SNS</p>
+        <ul class="sns-list">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 천울 (Cheonul). All rights reserved.</p>
+  </footer>
+
+  <!-- 티 상세 모달 -->
+  <div class="modal" id="tea-modal" role="dialog" aria-modal="true" aria-labelledby="tea-modal-title">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="tea-modal-close" aria-label="닫기">&times;</button>
+      <img src="images/tea1.jpg" alt="" class="modal-img" id="tea-modal-img">
+      <p class="card-type" id="tea-modal-type"></p>
+      <h2 id="tea-modal-title"></h2>
+      <p id="tea-modal-desc"></p>
+      <dl class="modal-info">
+        <div>
+          <dt>물 온도</dt>
+          <dd id="tea-modal-temp"></dd>
+        </div>
+        <div>
+          <dt>우리는 시간</dt>
+          <dd id="tea-modal-time"></dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/main.js"></script>
+</body>
 </html>
