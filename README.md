@@ -175,22 +175,22 @@ themeBtn.addEventListener('click', function () {
 **2) 함수의 동작과 클래스 변화** (`js/common.js`)
 
 ```js
-body.classList.toggle('dark');
-if (body.classList.contains('dark')) {
-  themeBtn.textContent = '라이트';
+body.classList.toggle("dark");
+if (body.classList.contains("dark")) {
+  themeBtn.textContent = "라이트";
 } else {
-  themeBtn.textContent = '다크';
+  themeBtn.textContent = "다크";
 }
 ```
 
 `classList.toggle('dark')`는 `body`에 `dark` 클래스가 없으면 추가하고, 있으면 `dark` 클래스를 제거한다.
 `classList.contains('dark')`로 지금 `dark` 클래스가 있는지 확인한다. `dark` 클래스가 있으면(다크모드라면) 버튼 글자를 "라이트"로, 없으면(라이트모드라면) "다크"로 바꾼다. 버튼에는 현재 모드와 반대 모드 이름이 보인다.(예를 들어 현재가 다크모드라면 버튼에는 라이트 모드 이름이 보임)
 
-| 클릭 | `body`의 상태 | 버튼 글자 | 화면 |
-| --- | --- | --- | --- |
-| 처음 상태 | `dark` 클래스 없음 | 다크 | 라이트모드 |
-| 첫 번째 클릭 | `dark` 클래스 추가 | 라이트 | 다크모드 |
-| 두 번째 클릭 | `dark` 클래스 제거 | 다크 | 라이트모드 |
+| 클릭         | `body`의 상태      | 버튼 글자 | 화면       |
+| ------------ | ------------------ | --------- | ---------- |
+| 처음 상태    | `dark` 클래스 없음 | 다크      | 라이트모드 |
+| 첫 번째 클릭 | `dark` 클래스 추가 | 라이트    | 다크모드   |
+| 두 번째 클릭 | `dark` 클래스 제거 | 다크      | 라이트모드 |
 
 **3) CSS에서 색상이 바뀌는 원리** (`css/style.css`)
 
@@ -290,12 +290,12 @@ JS가 `body`에 `dark` 클래스를 붙이면 `body.dark` 선택자가 적용되
 }
 ```
 
-| 선택자 | 속성 | 변화 | 화면 변화 | 바꾼 이유 |
-| --- | --- | --- | --- | --- |
-| `.story-inner` | `gap` | 64px → 40px | 사진과 글 사이 간격이 좁아진다 | 화면이 좁아져 두 칸의 너비도 줄어들기 때문에, 간격을 줄여 글이 들어갈 자리를 확보했다 |
-| `.story-img img` | `height` | 420px → 340px | 사진 높이가 낮아진다 | 사진 너비가 줄었는데 높이가 그대로면 세로로 길쭉해 보여서 함께 낮췄다 |
+| 선택자           | 속성     | 변화          | 화면 변화                      |
+| ---------------- | -------- | ------------- | ------------------------------ |
+| `.story-inner`   | `gap`    | 64px → 40px   | 사진과 글 사이 간격이 좁아진다 |
+| `.story-img img` | `height` | 420px → 340px | 사진 높이가 낮아진다           |
 
-`grid-template-columns`는 바꾸지 않았으므로 태블릿에서도 좌우 2단은 그대로 유지된다.
+화면이 좁아지면 사진과 글이 들어가는 두 칸의 너비도 함께 줄어든다. 그래서 `gap`을 줄여 글이 들어갈 자리를 확보했다. 사진은 너비가 줄었는데 높이가 그대로면 세로로 길쭉해 보여서 `height`도 함께 낮췄다. `grid-template-columns`는 바꾸지 않았으므로 좌우 2단은 그대로 유지된다.
 
 **4) 모바일** `@media (max-width: 767px)`
 
@@ -312,30 +312,34 @@ JS가 `body`에 `dark` 클래스를 붙이면 `body.dark` 선택자가 적용되
 
 `.story`와 `.story-text h2`는 다른 섹션과 값이 같아서 선택자를 묶어 작성했고, 바뀌는 속성은 아래 표에 함께 정리했다.
 
-| 선택자 | 속성 | 변화 | 화면 변화 | 바꾼 이유 |
-| --- | --- | --- | --- | --- |
-| `.story-inner` | `grid-template-columns` | `1fr 1fr` → `1fr` | 2단이 1단이 되어 사진 아래에 글이 온다 | 2단을 유지하면 글 한 줄이 너무 짧아져 읽기 불편하다 |
-| `.story-inner` | `gap` | 40px → 24px | 위 사진과 아래 글 사이 간격이 좁아진다 | 1단에서는 `gap`이 위아래 간격이 되므로, 사진과 글이 한 묶음으로 보이게 줄였다 |
-| `.story-inner` | `padding` | `0 24px` → `0 20px` | 좌우 여백이 줄어든다 | 좁은 화면에서 사진과 글이 쓸 수 있는 너비를 넓혔다 |
-| `.story-img img` | `height` | 340px → 220px | 사진 높이가 더 낮아진다 | 사진이 화면을 많이 차지하면 아래에 있는 글이 늦게 보인다 |
-| `.story` | `padding` | `96px 0` → `56px 0` | 영역의 위아래 여백이 줄어든다 | 작은 화면에서는 빈 공간이 크게 느껴지고 스크롤이 길어진다 |
-| `.story` | `min-height` | `calc(100vh - 72px)` → `auto` | 한 화면 높이를 채우지 않고 내용 높이만큼만 차지한다 | 1단이 되면 내용이 세로로 길어져 화면 높이에 맞출 필요가 없다 |
-| `.story-text h2` | `font-size` | 40px → 26px | 제목 글자가 작아진다 | 좁은 화면에서 제목이 본문에 비해 너무 커 보이지 않게 했다 |
+| 선택자           | 속성                    | 변화                          | 화면 변화                                           |
+| ---------------- | ----------------------- | ----------------------------- | --------------------------------------------------- |
+| `.story-inner`   | `grid-template-columns` | `1fr 1fr` → `1fr`             | 2단이 1단이 되어 사진 아래에 글이 온다              |
+| `.story-inner`   | `gap`                   | 40px → 24px                   | 위 사진과 아래 글 사이 간격이 좁아진다              |
+| `.story-inner`   | `padding`               | `0 24px` → `0 20px`           | 좌우 여백이 줄어든다                                |
+| `.story-img img` | `height`                | 340px → 220px                 | 사진 높이가 더 낮아진다                             |
+| `.story`         | `padding`               | `96px 0` → `56px 0`           | 영역의 위아래 여백이 줄어든다                       |
+| `.story`         | `min-height`            | `calc(100vh - 72px)` → `auto` | 한 화면 높이를 채우지 않고 내용 높이만큼만 차지한다 |
+| `.story-text h2` | `font-size`             | 40px → 26px                   | 제목 글자가 작아진다                                |
+
+모바일에서 2단을 유지하면 글 한 줄이 너무 짧아져 읽기 불편하다. 그래서 `grid-template-columns`를 `1fr`로 바꿔 1단으로 만들었다. 1단에서는 `gap`이 사진과 글의 위아래 간격이 되므로, 둘이 한 묶음으로 보이게 24px로 줄였다. 좌우 `padding`도 줄여 사진과 글이 쓸 수 있는 너비를 넓혔다.
+
+1단이 되면 내용이 세로로 길어진다. 사진이 화면을 많이 차지하면 아래 글이 늦게 보이기 때문에 사진 `height`를 220px로 낮췄고, `.story`의 위아래 `padding`도 줄여 스크롤이 길어지지 않게 했다. 화면 높이에 맞출 필요도 없어져서 `min-height`는 `auto`로 풀었다. 제목은 본문에 비해 너무 커 보이지 않도록 `font-size`를 26px로 줄였다.
 
 HTML에서 `.story-img`가 `.story-text`보다 먼저 나오기 때문에, 1단이 되면 순서대로 사진이 위, 글이 아래에 놓인다.
 767px 이하에서는 1023px 미디어쿼리도 함께 적용되지만, 같은 속성은 아래에 작성한 767px 쪽 값이 우선한다.
 
 **5) 화면별 속성 값 정리**
 
-| 선택자 | 속성 | PC (1024px 이상) | 태블릿 (768~1023px) | 모바일 (767px 이하) |
-| --- | --- | --- | --- | --- |
-| `.story-inner` | `grid-template-columns` | `1fr 1fr` | `1fr 1fr` | `1fr` |
-| `.story-inner` | `gap` | 64px | 40px | 24px |
-| `.story-inner` | `padding` | `0 24px` | `0 24px` | `0 20px` |
-| `.story-img img` | `height` | 420px | 340px | 220px |
-| `.story` | `padding` | `96px 0` | `96px 0` | `56px 0` |
-| `.story` | `min-height` | `calc(100vh - 72px)` | `calc(100vh - 72px)` | `auto` |
-| `.story-text h2` | `font-size` | 40px | 40px | 26px |
+| 선택자           | 속성                    | PC (1024px 이상)     | 태블릿 (768~1023px)  | 모바일 (767px 이하) |
+| ---------------- | ----------------------- | -------------------- | -------------------- | ------------------- |
+| `.story-inner`   | `grid-template-columns` | `1fr 1fr`            | `1fr 1fr`            | `1fr`               |
+| `.story-inner`   | `gap`                   | 64px                 | 40px                 | 24px                |
+| `.story-inner`   | `padding`               | `0 24px`             | `0 24px`             | `0 20px`            |
+| `.story-img img` | `height`                | 420px                | 340px                | 220px               |
+| `.story`         | `padding`               | `96px 0`             | `96px 0`             | `56px 0`            |
+| `.story`         | `min-height`            | `calc(100vh - 72px)` | `calc(100vh - 72px)` | `auto`              |
+| `.story-text h2` | `font-size`             | 40px                 | 40px                 | 26px                |
 
 - PC: 왼쪽에 사진, 오른쪽에 글이 같은 너비로 놓이고 간격이 넓다.
 - 태블릿: 좌우 2단은 그대로이고 간격과 사진 높이만 줄어든다.
