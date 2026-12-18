@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="천울 티 클래스 예약, 단체 주문 등 궁금한 점을 남겨 주세요. 영업일 기준 1~2일 내에 답변드립니다."
+    />
+    <title>천울(Cheonul) 문의하기</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr@4/dist/flatpickr.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <a href="index.html" class="logo">천울</a>
+
+        <nav class="gnb" id="gnb" aria-label="주 메뉴">
+          <ul class="gnb-list">
+            <li><a href="index.html#story">천울 이야기</a></li>
+            <li><a href="index.html#collection">천울 컬렉션</a></li>
+            <li><a href="index.html#brewing">우리는 법</a></li>
+            <li><a href="index.html#class">티 클래스</a></li>
+            <li><a href="contact.html" aria-current="page">문의하기</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-btns">
+          <button
+            type="button"
+            class="theme-btn"
+            id="theme-btn"
+            aria-label="다크 모드 전환"
+          >
+            다크
+          </button>
+          <button
+            type="button"
+            class="menu-btn"
+            id="menu-btn"
+            aria-label="메뉴 열기"
+          >
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="contact">
+      <section class="contact-head">
+        <p class="section-label">CONTACT</p>
+        <h1>문의하기</h1>
+        <p>티 클래스 예약, 단체 주문 및 브랜드 관련 궁금한 점을 남겨 주세요.</p>
+      </section>
+
+      <div class="contact-inner">
+        <aside class="contact-info">
+          <h2>티룸 안내</h2>
+          <dl>
+            <dt>티룸 주소</dt>
+            <dd>제주특별자치도 서귀포시 천울로 15, 1층</dd>
+            <dt>찾아오는 길</dt>
+            <dd>서귀포 버스터미널에서 차로 10분</dd>
+            <dt>운영 시간</dt>
+            <dd>화~일 11:00 ~ 20:00<br />매주 월요일 정기 휴무</dd>
+            <dt>연락처</dt>
+            <dd>064-123-4567<br />cheonul@cheonul.kr</dd>
+          </dl>
+        </aside>
+
+        <section class="contact-form-wrap">
+          <h2 class="form-title">문의 남기기</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">이름 <span class="required">*</span></label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="성함을 입력해 주세요"
+              />
+              <p class="error-msg" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="email">이메일 <span class="required">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@email.com"
+              />
+              <p class="error-msg" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="phone"
+                >연락처 <span class="optional">(선택)</span></label
+              >
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="010-0000-0000"
+              />
+              <p class="error-msg" id="phone-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="type"
+                  >문의 유형 <span class="required">*</span></label
+                >
+                <select id="type" name="type">
+                  <option value="">선택해 주세요</option>
+                  <option value="class">티 클래스</option>
+                  <option value="bulk">단체 주문</option>
+                  <option value="etc">기타</option>
+                </select>
+                <p class="error-msg" id="type-error" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="date"
+                  >희망 날짜 <span class="optional">(선택)</span></label
+                >
+                <input
+                  type="text"
+                  id="date"
+                  name="date"
+                  placeholder="날짜를 선택해 주세요"
+                  autocomplete="off"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message"
+                >문의 내용 <span class="required">*</span></label
+              >
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="문의하실 내용을 10자 이상 작성해 주세요."
+              ></textarea>
+              <p class="error-msg" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <button type="button" class="btn btn-block" id="submit-btn">
+              제출
+            </button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <p class="footer-logo">천울</p>
+          <p>천천히 우려낸 하루, Cheonul</p>
+        </div>
+        <address class="footer-info">
+          <p class="footer-title">티룸 위치 및 운영시간</p>
+          <p>제주특별자치도 서귀포시 천울로 15, 1층</p>
+          <p>화~일 11:00 ~ 20:00 (매주 월요일 휴무)</p>
+        </address>
+        <div class="footer-sns">
+          <p class="footer-title">SNS</p>
+          <ul class="sns-list">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 천울 (Cheonul). All rights reserved.</p>
+    </footer>
+
+    <div
+      class="modal"
+      id="success-modal"
+      role="alertdialog"
+      aria-modal="true"
+      aria-labelledby="success-modal-title"
+    >
+      <div class="modal-box modal-small">
+        <button
+          type="button"
+          class="modal-close"
+          id="success-modal-close"
+          aria-label="닫기"
+        >
+          &times;
+        </button>
+        <p class="success-icon" aria-hidden="true">&#10003;</p>
+        <h2 id="success-modal-title">문의가 접수되었습니다</h2>
+        <p>남겨 주신 문의는 확인 후 답변드리겠습니다.</p>
+        <button type="button" class="btn btn-block" id="success-modal-ok">
+          확인
+        </button>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr@4/dist/flatpickr.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr@4/dist/l10n/ko.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>
